@@ -1,0 +1,42 @@
+/* Custom utilities & subtle scrollbars complementing Tailwind CDN */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Smooth image zoom for hero slider */
+.slider-image-active {
+  animation: kenBurns 8s ease-out forwards;
+}
+
+@keyframes kenBurns {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.06);
+  }
+}
+
+/* Hide scrollbar for horizontal sliders */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Proper line-height for Marathi (Devanagari) headings & text across all pages */
+html[lang='mr'] h1,
+html[lang='mr'] h2,
+html[lang='mr'] h3,
+html[lang='mr'] .font-display {
+  line-height: 1.45 !important;
+}
+
+html[lang='mr'] p,
+html[lang='mr'] li {
+  line-height: 1.7;
+}
